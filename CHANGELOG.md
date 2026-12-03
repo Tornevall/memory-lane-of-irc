@@ -7,7 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
-- No pending changes.
+- Configure daily Dependabot checks for npm with grouped security updates.
+- Document private vulnerability reporting in SECURITY.md. No runtime, dependency constraints or release versions changed.
 
 ## [1.0.2] - 2026-07-24
 
