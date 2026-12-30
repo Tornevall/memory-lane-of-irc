@@ -7,7 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
-- No pending changes.
+### Security
+- Update Vite to 7.3.8, esbuild and its platform packages to 0.28.2, and React Router to 7.18.8. Refresh affected transitive dependencies within existing major ranges to address reported npm advisories (including cross-spawn and flatted). No application source or deployment changes; rebuild using the updated lockfile after review.
 
 ## [1.0.2] - 2026-07-24
 
